@@ -1,0 +1,19 @@
+{
+  "image_dir": "/path/to/your/nifti/images",
+  "split_file": "/path/to/split.json",
+  "output_dir": "./ssl_checkpoints",
+  "model_type": "simmim",
+  "mask_ratio": 0.6,
+  "patch_size": [16, 16, 16],
+  "mask_patch_size": [32, 32, 32],
+  "norm_pix_loss": false,
+  "batch_size": 1,
+  "epochs": 100,
+  "learning_rate": 1e-4,
+  "weight_decay": 0.05,
+  "num_workers": 4,
+  "target_size": null,
+  "clip_intensity": null,
+  "save_encoder_every": 10
+}
+
